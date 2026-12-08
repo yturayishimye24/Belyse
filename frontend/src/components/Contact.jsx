@@ -15,7 +15,7 @@ export default function Contact() {
     e.preventDefault();
     setLoading(true);
     try {
-      await emailjs.sendForm("service_fvyjy5k", "template_wjatw3b", form.current, "vfvKIY9D4tzjlkrbJ");
+      await emailjs.sendForm("service_4t7ujpa", "template_wjatw3b", form.current, "vfvKIY9D4tzjlkrbJ");
       alert("Message sent successfully!");
       form.current.reset();
     } catch {
@@ -52,15 +52,15 @@ export default function Contact() {
         <button
           type="submit"
           disabled={loading}
-          className="rounded-full bg-gradient-to-r from-[#0D4580] to-[#008D9F] py-3 text-sm font-semibold text-white shadow-md transition-transform hover:-translate-y-0.5 disabled:cursor-not-allowed disabled:opacity-60 sm:col-span-2"
+          className="rounded-full bg-black py-3 text-sm font-semibold text-white shadow-md transition-transform hover:-translate-y-0.5 disabled:cursor-not-allowed disabled:opacity-60 sm:col-span-2"
         >
           {loading ? "Sending..." : "Send message"}
         </button>
       </form>
 
       {loading && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#0A4857]/40 px-4" role="dialog" aria-modal="true" aria-label="Sending message">
-          <div className="flex min-h-[188px] w-full max-w-sm items-center justify-center rounded-3xl bg-white shadow-xl">
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#0A4857] px-4" role="dialog" aria-modal="true" aria-label="Sending message">
+          <div className="flex min-h-[188px] w-full max-w-sm items-center justify-center rounded-3xl shadow-xl">
             <BlinkBlur color={["#0D4580", "#0A4857", "#008D9F", "#45c4cf"]} size="medium" text="" textColor="" />
           </div>
         </div>
